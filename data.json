@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:14:27.037355+00:00",
+  "generatedAt": "2026-12-19T23:00:59.232052+00:00",
   "stationCode": "F712000102",
   "sources": {
     "observations": "https://www.vigicrues.gouv.fr/services/observations.json/index.php?CdStationHydro=F712000102&GrdSerie=H&FormatDate=iso",
@@ -13399,6 +13399,54 @@
         {
           "DtObsHydro": "2026-12-19T20:00:00+00:00",
           "ResObsHydro": 0.27
+        },
+        {
+          "DtObsHydro": "2026-12-19T20:10:00+00:00",
+          "ResObsHydro": 0.26
+        },
+        {
+          "DtObsHydro": "2026-12-19T20:20:00+00:00",
+          "ResObsHydro": 0.25
+        },
+        {
+          "DtObsHydro": "2026-12-19T20:30:00+00:00",
+          "ResObsHydro": 0.24
+        },
+        {
+          "DtObsHydro": "2026-12-19T20:40:00+00:00",
+          "ResObsHydro": 0.23
+        },
+        {
+          "DtObsHydro": "2026-12-19T20:50:00+00:00",
+          "ResObsHydro": 0.24
+        },
+        {
+          "DtObsHydro": "2026-12-19T21:00:00+00:00",
+          "ResObsHydro": 0.24
+        },
+        {
+          "DtObsHydro": "2026-12-19T21:10:00+00:00",
+          "ResObsHydro": 0.23
+        },
+        {
+          "DtObsHydro": "2026-12-19T21:20:00+00:00",
+          "ResObsHydro": 0.23
+        },
+        {
+          "DtObsHydro": "2026-12-19T21:30:00+00:00",
+          "ResObsHydro": 0.23
+        },
+        {
+          "DtObsHydro": "2026-12-19T21:40:00+00:00",
+          "ResObsHydro": 0.22
+        },
+        {
+          "DtObsHydro": "2026-12-19T21:50:00+00:00",
+          "ResObsHydro": 0.23
+        },
+        {
+          "DtObsHydro": "2026-12-19T22:00:00+00:00",
+          "ResObsHydro": 0.22
         }
       ]
     },
