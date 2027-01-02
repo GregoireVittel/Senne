@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:25:55.068054+00:00",
+  "generatedAt": "2027-01-02T11:25:16.577620+00:00",
   "stationCode": "F712000102",
   "sources": {
     "observations": "https://www.vigicrues.gouv.fr/services/observations.json/index.php?CdStationHydro=F712000102&GrdSerie=H&FormatDate=iso",
@@ -20575,6 +20575,198 @@
         {
           "DtObsHydro": "2027-01-02T03:00:00+00:00",
           "ResObsHydro": 0.4
+        },
+        {
+          "DtObsHydro": "2027-01-02T03:10:00+00:00",
+          "ResObsHydro": 0.38
+        },
+        {
+          "DtObsHydro": "2027-01-02T03:20:00+00:00",
+          "ResObsHydro": 0.4
+        },
+        {
+          "DtObsHydro": "2027-01-02T03:30:00+00:00",
+          "ResObsHydro": 0.39
+        },
+        {
+          "DtObsHydro": "2027-01-02T03:40:00+00:00",
+          "ResObsHydro": 0.39
+        },
+        {
+          "DtObsHydro": "2027-01-02T03:50:00+00:00",
+          "ResObsHydro": 0.4
+        },
+        {
+          "DtObsHydro": "2027-01-02T04:00:00+00:00",
+          "ResObsHydro": 0.39
+        },
+        {
+          "DtObsHydro": "2027-01-02T04:10:00+00:00",
+          "ResObsHydro": 0.39
+        },
+        {
+          "DtObsHydro": "2027-01-02T04:20:00+00:00",
+          "ResObsHydro": 0.39
+        },
+        {
+          "DtObsHydro": "2027-01-02T04:30:00+00:00",
+          "ResObsHydro": 0.41
+        },
+        {
+          "DtObsHydro": "2027-01-02T04:40:00+00:00",
+          "ResObsHydro": 0.4
+        },
+        {
+          "DtObsHydro": "2027-01-02T04:50:00+00:00",
+          "ResObsHydro": 0.39
+        },
+        {
+          "DtObsHydro": "2027-01-02T05:00:00+00:00",
+          "ResObsHydro": 0.4
+        },
+        {
+          "DtObsHydro": "2027-01-02T05:10:00+00:00",
+          "ResObsHydro": 0.39
+        },
+        {
+          "DtObsHydro": "2027-01-02T05:20:00+00:00",
+          "ResObsHydro": 0.4
+        },
+        {
+          "DtObsHydro": "2027-01-02T05:30:00+00:00",
+          "ResObsHydro": 0.4
+        },
+        {
+          "DtObsHydro": "2027-01-02T05:40:00+00:00",
+          "ResObsHydro": 0.4
+        },
+        {
+          "DtObsHydro": "2027-01-02T05:50:00+00:00",
+          "ResObsHydro": 0.4
+        },
+        {
+          "DtObsHydro": "2027-01-02T06:00:00+00:00",
+          "ResObsHydro": 0.38
+        },
+        {
+          "DtObsHydro": "2027-01-02T06:10:00+00:00",
+          "ResObsHydro": 0.4
+        },
+        {
+          "DtObsHydro": "2027-01-02T06:20:00+00:00",
+          "ResObsHydro": 0.48
+        },
+        {
+          "DtObsHydro": "2027-01-02T06:30:00+00:00",
+          "ResObsHydro": 0.43
+        },
+        {
+          "DtObsHydro": "2027-01-02T06:40:00+00:00",
+          "ResObsHydro": 0.41
+        },
+        {
+          "DtObsHydro": "2027-01-02T06:50:00+00:00",
+          "ResObsHydro": 0.41
+        },
+        {
+          "DtObsHydro": "2027-01-02T07:00:00+00:00",
+          "ResObsHydro": 0.4
+        },
+        {
+          "DtObsHydro": "2027-01-02T07:10:00+00:00",
+          "ResObsHydro": 0.43
+        },
+        {
+          "DtObsHydro": "2027-01-02T07:20:00+00:00",
+          "ResObsHydro": 0.44
+        },
+        {
+          "DtObsHydro": "2027-01-02T07:30:00+00:00",
+          "ResObsHydro": 0.43
+        },
+        {
+          "DtObsHydro": "2027-01-02T07:40:00+00:00",
+          "ResObsHydro": 0.41
+        },
+        {
+          "DtObsHydro": "2027-01-02T07:50:00+00:00",
+          "ResObsHydro": 0.41
+        },
+        {
+          "DtObsHydro": "2027-01-02T08:00:00+00:00",
+          "ResObsHydro": 0.45
+        },
+        {
+          "DtObsHydro": "2027-01-02T08:10:00+00:00",
+          "ResObsHydro": 0.42
+        },
+        {
+          "DtObsHydro": "2027-01-02T08:20:00+00:00",
+          "ResObsHydro": 0.44
+        },
+        {
+          "DtObsHydro": "2027-01-02T08:30:00+00:00",
+          "ResObsHydro": 0.45
+        },
+        {
+          "DtObsHydro": "2027-01-02T08:40:00+00:00",
+          "ResObsHydro": 0.43
+        },
+        {
+          "DtObsHydro": "2027-01-02T08:50:00+00:00",
+          "ResObsHydro": 0.46
+        },
+        {
+          "DtObsHydro": "2027-01-02T09:00:00+00:00",
+          "ResObsHydro": 0.47
+        },
+        {
+          "DtObsHydro": "2027-01-02T09:10:00+00:00",
+          "ResObsHydro": 0.45
+        },
+        {
+          "DtObsHydro": "2027-01-02T09:20:00+00:00",
+          "ResObsHydro": 0.45
+        },
+        {
+          "DtObsHydro": "2027-01-02T09:30:00+00:00",
+          "ResObsHydro": 0.43
+        },
+        {
+          "DtObsHydro": "2027-01-02T09:40:00+00:00",
+          "ResObsHydro": 0.44
+        },
+        {
+          "DtObsHydro": "2027-01-02T09:50:00+00:00",
+          "ResObsHydro": 0.47
+        },
+        {
+          "DtObsHydro": "2027-01-02T10:00:00+00:00",
+          "ResObsHydro": 0.48
+        },
+        {
+          "DtObsHydro": "2027-01-02T10:10:00+00:00",
+          "ResObsHydro": 0.42
+        },
+        {
+          "DtObsHydro": "2027-01-02T10:20:00+00:00",
+          "ResObsHydro": 0.44
+        },
+        {
+          "DtObsHydro": "2027-01-02T10:30:00+00:00",
+          "ResObsHydro": 0.46
+        },
+        {
+          "DtObsHydro": "2027-01-02T10:40:00+00:00",
+          "ResObsHydro": 0.44
+        },
+        {
+          "DtObsHydro": "2027-01-02T10:50:00+00:00",
+          "ResObsHydro": 0.45
+        },
+        {
+          "DtObsHydro": "2027-01-02T11:00:00+00:00",
+          "ResObsHydro": 0.43
         }
       ]
     },
